@@ -5,7 +5,7 @@
 Experienced in event-driven architectures, async processing pipelines, and cloud deployments.
 **Available for freelance & contract work, remote worldwide.**
 
-🌐 [abderrahmen.dev](https://sfeyhi.com) · 📄 [Resume](https://sfeyhi.com/resume) ([PDF](https://sfeyhi.com/cv_abderrahmen_sfayhi.pdf)) · 💼 [LinkedIn](https://linkedin.com/in/abderrahmen-sfayhi) · ✉️ abderrahmensfayhi@gmail.com
+🌐 [sfeyhi.com](https://sfeyhi.com) · 📄 [Resume](https://sfeyhi.com/resume) ([PDF](https://sfeyhi.com/cv_abderrahmen_sfayhi.pdf)) · 💼 [LinkedIn](https://linkedin.com/in/abderrahmen-sfayhi) · ✉️ abderrahmensfayhi@gmail.com
 
 ## Experience
 
